@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIPGIZI SARASWATI V2</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #243047;
+    }
+    header {
+      background: #087f6b;
+      color: white;
+      padding: 24px;
+    }
+    header h1 { margin: 0 0 8px; }
+    main {
+      max-width: 900px;
+      margin: 25px auto;
+      padding: 16px;
+    }
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 2px 10px #0001;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .menu div {
+      background: #e4f5ef;
+      padding: 18px;
+      border-radius: 10px;
+    }
+    .status { color: #087f6b; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SIPGIZI SARASWATI</h1>
+    <div>Instalasi Gizi RSU Saraswati</div>
+    <small>Versi 2.0</small>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Selamat Datang</h2>
+      <p>Sistem Informasi Pelayanan Instalasi Gizi.</p>
+      <p class="status">Aplikasi baru berhasil dimuat.</p>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Menu Aplikasi</h2>
+      <div class="menu">
+        <div>👨‍⚕️ Data Pasien</div>
+        <div>🥗 Pengaturan Diet</div>
+        <div>🍱 Distribusi Makanan</div>
+        <div>🏷️ Cetak Stiker</div>
+        <div>👩‍🍳 Persiapan Dapur</div>
+        <div>📊 Laporan</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
